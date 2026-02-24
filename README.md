@@ -79,51 +79,51 @@ Login Credentials
 ***
 
 
-![Attendance](Screenshots/attendance.jpeg)
+![Attendance](Screenshots/attendance.png)
 
 ***
 
-![Class room](Screenshots/class-room.jpeg)
+![Class room](Screenshots/class-room.png)
 
 ***
 
-![Dashboard](Screenshots/dashboard.jpeg)
+![Dashboard](Screenshots/dashboard.png)
 
 ***
 
-![Exam](Screenshots/exam.jpeg)
+![Exam](Screenshots/exam.png)
 
 ***
 
-![Exam Result](Screenshots/exam-result.jpeg)
+![Exam Result](Screenshots/exam-result.png)
 
 ***
 
-![Notice](Screenshots/notice.jpeg)
+![Notice](Screenshots/notice.png)
 
 ***
 
-![Parents](Screenshots/parents.jpeg)
+![Parents](Screenshots/parents.png)
 
 ***
 
-![Schedule](Screenshots/schedule.jpeg)
+![Schedule](Screenshots/schedule.png)
 
 ***
 
-![Student](Screenshots/student.jpeg)
+![Student](Screenshots/student.png)
 
 ***
 
-![Admin Dashboard](Screenshots/subject.jpeg)
+![Admin Dashboard](Screenshots/subject.png)
 
 ***
 
-![Teacher](Screenshots/teacher.jpeg)
+![Teacher](Screenshots/teacher.png)
 
 ***
 
-![Users](Screenshots/users.jpeg)
+![Users](Screenshots/users.png)
 
 
 ## 📌 How to Run the Project
